@@ -4,7 +4,7 @@ Take Screenshot -> Extract Text from Image -> URL Encode -> Open URLs <page>#ocr
 
 Usage: python3 make_shortcut.py PAGE_URL OUTPUT.shortcut
 The output is unsigned; sign it with:
-    shortcuts sign --mode anyone --input OUTPUT.shortcut --output "Who's That.shortcut"
+    shortcuts sign --mode anyone --input OUTPUT.shortcut --output whos-that.shortcut
 """
 
 import plistlib
