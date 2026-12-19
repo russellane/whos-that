@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111114">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Who's that?</title>
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-32.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Who's that?</h1>
+  <button id="search-btn" class="ghost" type="button">Search</button>
+</header>
+<main id="main" aria-live="polite">
+  <p class="muted">Loading…</p>
+</main>
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <article class="sheet-card" role="dialog" aria-modal="true" aria-label="Actor details">
+    <button class="sheet-close" type="button" data-close aria-label="Close">×</button>
+    <div id="sheet-body"></div>
+  </article>
+</div>
+<footer class="foot">Cast and headshots from <a href="https://www.themoviedb.org">TMDB</a>; this app uses the TMDB API but is not endorsed or certified by TMDB. In-character photos from <a href="https://www.tvmaze.com">TVmaze</a> (CC BY-SA). Dated photos from <a href="https://commons.wikimedia.org">Wikimedia Commons</a>; tap an actor for the photo’s source.</footer>
+<script src="app.js"></script>
+</body>
+</html>
