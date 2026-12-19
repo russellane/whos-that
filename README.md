@@ -1,5 +1,7 @@
 # Who's that?
 
+<span style="color:#8b949e">Run: Friday, December 18, 2026, 8:54 PM MST</span>
+
 Pause Netflix or HBO Max on your iPhone and press one button. You get the cast of the episode you're watching, with photos and character names. Guest stars come first, because they're usually the "who *is* that?" face. Tap anyone to see their age, a short bio and what else they've been in.
 
 ## How it works
